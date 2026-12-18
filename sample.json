@@ -1,0 +1,38 @@
+[
+  {
+    "id": "latency-34", "source": "Uptime monitor", "topic": "checkout latency", "kind": "urgent", "ageMinutes": 4,
+    "title": "Checkout latency tripled",
+    "detail": "The slowest 5% of checkout requests now take at least 2.4 seconds, up from 0.8 seconds. The increase started just after the latest release. Payment success rates are steady.",
+    "step": "Pause the rollout and compare checkout traces from before and after the release."
+  },
+  {
+    "id": "load-72", "source": "Data agent", "topic": "Imports", "kind": "task", "ageMinutes": 86,
+    "title": "Warehouse import stopped at 62%",
+    "detail": "No new rows have arrived since batch 31. The source still has 19 batches available. The last checkpoint is intact.",
+    "step": "Check the worker logs and resume the import at batch 32 if the checkpoint is valid."
+  },
+  {
+    "id": "docs-224", "source": "Release agent", "topic": "Documentation", "kind": "approval", "ageMinutes": 18,
+    "title": "Migration guide needs review",
+    "detail": "All five examples pass on a clean install. The upgrade section still needs a decision on how long the old flag will be supported.",
+    "step": "Ask the release owner to confirm the deprecation date before publishing the guide."
+  },
+  {
+    "id": "event-45", "source": "Calendar", "topic": "Planning", "kind": "update", "ageMinutes": 30,
+    "title": "Planning overlaps the demo",
+    "detail": "The planning session now overlaps the last 15 minutes of the customer demo. The next half hour is open for the whole team.",
+    "step": "Suggest moving planning back by 30 minutes."
+  },
+  {
+    "id": "load-70", "source": "Data agent", "topic": "Quality checks", "kind": "routine", "ageMinutes": 91,
+    "title": "Nightly data checks passed",
+    "detail": "All 48 checks passed for the previous warehouse snapshot. There are no new schema changes or missing partitions.",
+    "step": "Keep the validation summary with the snapshot for the next review."
+  },
+  {
+    "id": "docs-220", "source": "Release agent", "topic": "Documentation", "kind": "routine", "ageMinutes": 120,
+    "title": "Reference pages rebuilt",
+    "detail": "The site build completed in 42 seconds. All 128 internal links resolve.",
+    "step": "Add the successful build to the release notes."
+  }
+]

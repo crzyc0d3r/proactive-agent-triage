@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lookout · Agent review</title>
+  <link rel="icon" href="lookout.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand"><svg viewBox="0 0 38 38" aria-hidden="true">
+        <path d="M1 27 14 5l6 10 5-8 12 20H26l-6-10-6 10z" fill="currentColor"/>
+        <path d="M4 32h30" stroke="currentColor" stroke-width="3"/>
+      </svg>Lookout</div>
+      <div class="actions">
+        <button id="audit"><span data-icon="history"></span>Activity</button>
+        <button id="check"><span data-icon="refresh"></span>Check now</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="banner">
+      <div id="source"></div>
+      <h1>Agent brief</h1>
+      <p id="summary">Checking for reports…</p>
+    </div>
+    <div id="warning" role="alert" hidden></div>
+    <div class="status">
+      <div class="lanes" role="group" aria-label="Review queues"></div>
+      <div class="next"><span data-icon="clock"></span><span id="next"></span></div>
+    </div>
+    <div class="workspace">
+      <nav aria-label="Findings" id="items"></nav>
+      <article id="detail" aria-label="Report details" tabindex="-1"></article>
+    </div>
+    <footer><span data-icon="lock"></span>Decisions stay on this machine. No message or action leaves Lookout.</footer>
+  </main>
+  <dialog aria-labelledby="logtitle">
+    <div class="dialoghead"><h2 id="logtitle">Activity</h2>
+      <form method="dialog"><button>Close</button></form>
+    </div>
+    <ol id="log"></ol>
+  </dialog>
+  <div role="status" id="notice"></div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.log
+*.tmp
+.state/
+coverage/
+*.local.json
+reports.json
+.DS_Store
