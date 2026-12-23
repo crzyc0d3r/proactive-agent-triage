@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 817" width="960" height="817" role="img" aria-labelledby="title desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Lookout sorts local reports into Now, Today and Held back, then records feedback and approvals locally.</title>
+  <desc id="desc">Scheduled, urgent, stalled or manual checks read reports. Priority rules consider votes for the same source and topic. Users can raise a held item to Now and review a suggested reply. Approvals only update the local log.</desc>
+  <rect x="1" y="1" width="958" height="815" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="293.5" y="24" width="373" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="61" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">Local reports</text>
+  <rect x="317.5" y="40" width="30" height="6" rx="3" fill="#277c83" stroke="none" stroke-width="1.6"/>
+  <rect x="317.5" y="50" width="30" height="6" rx="3" fill="#338f9c" stroke="none" stroke-width="1.6"/>
+  <rect x="317.5" y="60" width="30" height="6" rx="3" fill="#315e9c" stroke="none" stroke-width="1.6"/>
+  <text x="480" y="116" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">A timer, an urgent report, a stalled task or a manual check starts a review.</text>
+  <path d="M480 134V168" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(480 178)"/>
+  <rect x="189" y="182" width="582" height="82" rx="15" fill="#1e3147" stroke="#809bb8" stroke-width="1.6"/>
+  <text x="480" y="215" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Validate and deduplicate</text>
+  <text x="480" y="243" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Apply priority rules and earlier ratings.</text>
+  <path d="M426 264 V282 Q426 294 412 294 H191 Q177 294 177 306 V315" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(177 325)"/>
+  <path d="M534 264 V282 Q534 294 548 294 H769 Q783 294 783 306 V315" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(783 325)"/>
+  <path d="M480 264V315" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(480 325)"/>
+  <text x="177" y="360" font-size="28" font-weight="700" text-anchor="middle" fill="#57e0cb">Now</text>
+  <rect x="101" y="383" width="152" height="16" rx="6" fill="#103633" stroke="#317e75" stroke-width="1"/>
+  <rect x="110" y="389" width="115" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="101" y="406" width="152" height="16" rx="6" fill="#103633" stroke="#317e75" stroke-width="1"/>
+  <rect x="110" y="412" width="84" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="101" y="429" width="152" height="16" rx="6" fill="#103633" stroke="#317e75" stroke-width="1"/>
+  <rect x="110" y="435" width="59" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <text x="177" y="481" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Urgent reports and</text>
+  <text x="177" y="508" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">tasks stalled for 1 hour</text>
+  <text x="480" y="360" font-size="28" font-weight="700" text-anchor="middle" fill="#8eb5ff">Today</text>
+  <rect x="404" y="383" width="152" height="16" rx="6" fill="#192e4e" stroke="#456ca6" stroke-width="1"/>
+  <rect x="413" y="389" width="115" height="4" rx="2" fill="#8eb5ff" stroke="none" stroke-width="1.6"/>
+  <rect x="404" y="406" width="152" height="16" rx="6" fill="#192e4e" stroke="#456ca6" stroke-width="1"/>
+  <rect x="413" y="412" width="84" height="4" rx="2" fill="#8eb5ff" stroke="none" stroke-width="1.6"/>
+  <rect x="404" y="429" width="152" height="16" rx="6" fill="#192e4e" stroke="#456ca6" stroke-width="1"/>
+  <text x="480" y="481" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Approvals and</text>
+  <text x="480" y="508" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">ordinary updates</text>
+  <text x="783" y="360" font-size="28" font-weight="700" text-anchor="middle" fill="#ffad79">Held back</text>
+  <rect x="707" y="383" width="152" height="16" rx="6" fill="#392a26" stroke="#ac6946" stroke-width="1"/>
+  <rect x="716" y="389" width="115" height="4" rx="2" fill="#ffad79" stroke="none" stroke-width="1.6"/>
+  <rect x="707" y="406" width="152" height="16" rx="6" fill="#392a26" stroke="#ac6946" stroke-width="1"/>
+  <rect x="707" y="429" width="152" height="16" rx="6" fill="#392a26" stroke="#ac6946" stroke-width="1"/>
+  <text x="783" y="481" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Routine reports and</text>
+  <text x="783" y="508" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">lower-rated updates</text>
+  <path d="M783 527V537Q783 557 763 557H197Q177 557 177 540V537" stroke="#ffad79" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+  <polygon points="0,0 -7,12 7,12" fill="#ffad79" transform="translate(177 527)"/>
+  <rect x="553" y="541" width="168" height="33" rx="14" fill="#101b2a" stroke="none" stroke-width="1.6"/>
+  <text x="637" y="563" font-size="20" font-weight="600" text-anchor="middle" fill="#ffad79">Raise to Now</text>
+  <path d="M111 528V622Q111 638 127 638H219" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -12,-7 -12,7" fill="#57e0cb" transform="translate(229 638)"/>
+  <path d="M480 530V582" stroke="#101b2a" stroke-width="12" fill="none"/>
+  <path d="M480 530V584" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(480 594)"/>
+  <rect x="233" y="597" width="494" height="82" rx="15" fill="#1e3147" stroke="#809bb8" stroke-width="1.6"/>
+  <text x="480" y="630" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Review a suggested reply</text>
+  <text x="480" y="658" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Approve it on this machine only.</text>
+  <path d="M480 679V696" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(480 706)"/>
+  <rect x="269" y="710" width="422" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="747" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Local decision log</text>
+  <circle cx="308" cy="739" r="15" fill="#247e76" stroke="none" stroke-width="2.5"/>
+  <path d="M301.0 739l5 5 10 -11" stroke="#f1f5fc" stroke-width="3" fill="none"/>
+  <path d="M691 739H904Q928 739 928 715V247Q928 223 904 223H785" stroke="#ffad79" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+  <polygon points="0,0 12,-7 12,7" fill="#ffad79" transform="translate(775 223)"/>
+  <text x="811" y="696" font-size="19" font-weight="600" text-anchor="middle" fill="#ffad79">Previous votes</text>
+  <text x="480" y="794" font-size="19" font-weight="400" text-anchor="middle" fill="#c0cfe2">Votes affect future updates and routine reports from the same source and topic.</text>
+</svg>

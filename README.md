@@ -56,21 +56,7 @@ Keep this file as a cumulative list of facts. Give every new report a unique, st
 
 ## How decisions work
 
-```mermaid
-flowchart TD
-    A["Clock, urgent event, stall or manual check"] --> B["Read local reports"]
-    B --> C["Validate and deduplicate"]
-    C --> D["Apply priority rules and votes"]
-    D --> N["Now"]
-    D --> T["Today"]
-    D --> H["Held back with reason"]
-    H -->|Raise| N
-    T --> R["Review suggested reply"]
-    N --> R
-    R -->|Approve| L["Local decision log"]
-    D --> L
-    L -->|Earlier votes| D
-```
+![Lookout sorts local reports into Now, Today and Held back, then records feedback and approvals locally.](docs/architecture.svg)
 
 | Report kind | Default queue | How it changes |
 | --- | --- | --- |
